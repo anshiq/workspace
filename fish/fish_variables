@@ -1,0 +1,4 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR __fish_initialized:4300
+SETUVAR fish_user_paths:/Users/anshiksingh/\x2etmuxifier/bin\x1e/Users/anshiksingh/\x2ego/bin\x1e/Users/anshiksingh/\x2elocal/bin\x1e/Users/anshiksingh/\x2enpm\x2dglobal/bin

@@ -1,0 +1,68 @@
+
+[window]
+padding         = { x = 12, y = 10 }
+decorations     = "full"
+opacity         = 0.95
+blur            = true
+title           = "Alacritty"
+dynamic_title   = true
+startup_mode    = "Windowed"
+
+[scrolling]
+history    = 10000
+multiplier = 5
+
+[font]
+normal  = { family = "Hack Nerd Font Mono", style = "Regular" }
+bold    = { family = "Hack Nerd Font Mono", style = "Bold" }
+italic  = { family = "Hack Nerd Font Mono", style = "Italic" }
+bold_italic = { family = "Hack Nerd Font Mono", style = "Bold Italic" }
+
+size = 13.5
+
+[cursor]
+style      = { shape = "Block", blinking = "On" }
+vi_mode_style = { shape = "Block" }
+
+
+# Catppuccin Mocha — matches Zellij + Helix themes
+[colors.primary]
+background = "#1e1e2e"
+foreground = "#cdd6f4"
+
+[colors.cursor]
+text   = "#1e1e2e"
+cursor = "#f5e0dc"
+
+[colors.normal]
+black   = "#45475a"
+red     = "#f38ba8"
+green   = "#a6e3a1"
+yellow  = "#f9e2af"
+blue    = "#89b4fa"
+magenta = "#f5c2e7"
+cyan    = "#94e2d5"
+white   = "#bac2de"
+
+[colors.bright]
+black   = "#585b70"
+red     = "#f38ba8"
+green   = "#a6e3a1"
+yellow  = "#f9e2af"
+blue    = "#89b4fa"
+magenta = "#f5c2e7"
+cyan    = "#94e2d5"
+white   = "#a6adc8"
+
+[keyboard]
+bindings = [
+  { key = "Return",  mods = "Super|Shift", action = "SpawnNewInstance" },
+  { key = "V",       mods = "Control|Shift", action = "Paste" },
+  { key = "C",       mods = "Control|Shift", action = "Copy" },
+  { key = "Plus",    mods = "Control",       action = "IncreaseFontSize" },
+  { key = "Minus",   mods = "Control",       action = "DecreaseFontSize" },
+  { key = "Key0",    mods = "Control",       action = "ResetFontSize" },
+]
+
+[mouse]
+hide_when_typing = true
